@@ -4,9 +4,13 @@
 Nome | Papel
 -- | --
 Irene Schmidt | Desenvolvedora, responsável pela documentação
+
 Irlane Schmidt | Desenvolvedora, responsável pela documentação
+
 Kaio Henrique | Desenvolvedor, scrum master
+
 Larissa Rangel | Desenvolvedora, responsável pelo banco de dados
+
 Thiago Carvalho | Desenvolvedor, responsável pelos diagramas
 
 </div></b><!--EndFragment-->
